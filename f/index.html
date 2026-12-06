@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Füße geteilt — ANNÉES</title>
+<meta name="description" content="Jemand hat seine Füße mit dir geteilt – damit jeder Schuh, den du aussuchst, sofort passt.">
+<meta name="theme-color" content="#080808">
+<meta property="og:site_name" content="ANNÉES">
+<meta property="og:title" content="🎁 Füße für ANNÉES">
+<meta property="og:description" content="Damit jeder Schuh, den du aussuchst, sofort passt.">
+<meta property="og:image" content="https://années.de/assets/img/og-image.png">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<!--
+  Fußkreis-Einladung (App: SchuhDoku/Features/Circle, Konzept: docs/fusskreis/Konzept.md im App-Repo).
+  Link: https://années.de/f/#XXXXX-XXXXX. Der Code steht im Fragment (#…): Browser schicken ihn nie an einen Server,
+  er landet also weder bei GitHub noch in Logs. Mit installierter App öffnet iOS direkt die App (Universal Link,
+  /.well-known/apple-app-site-association); diese Seite sieht nur, wer die App noch nicht hat.
+-->
+<style>
+  @font-face{font-family:"Inter";font-weight:400 700;font-display:swap;src:url("/assets/fonts/inter-latin-var.woff2") format("woff2")}
+  @font-face{font-family:"Playfair Display";font-weight:500 700;font-display:swap;src:url("/assets/fonts/playfair-display-latin-var.woff2") format("woff2")}
+  :root{--bg:#080808;--text:#f6f5f2;--muted:#a8a49c;--line:rgba(255,255,255,.10);--accent:#7aa2ff;--accent2:#66e0d0;
+        --serif:"Playfair Display",Georgia,serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+        --ease:cubic-bezier(.2,.7,.2,1)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;
+       min-height:100svh;display:flex;align-items:center;justify-content:center;padding:32px 22px}
+  main{width:100%;max-width:440px;text-align:center}
+  .brand{font-family:var(--serif);font-weight:700;font-size:22px;letter-spacing:.08em;text-decoration:none;color:var(--text)}
+  .ring{width:132px;height:132px;margin:34px auto 26px;border-radius:50%;padding:4px;
+        background:conic-gradient(from 0deg,var(--accent),var(--accent2),#c8f23a,var(--accent));animation:spin 6s linear infinite}
+  .ring div{width:100%;height:100%;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center;
+            font-size:52px;animation:spin 6s linear infinite reverse}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion:reduce){.ring,.ring div{animation:none}}
+  .eyebrow{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:14px}
+  h1{font-family:var(--serif);font-weight:500;font-size:clamp(28px,8vw,38px);line-height:1.15;margin-bottom:12px}
+  p{color:var(--muted)}
+  .code{margin:28px 0 12px;padding:20px 12px;border:1px solid var(--line);border-radius:22px;background:rgba(255,255,255,.04);
+        font:800 clamp(26px,8.5vw,34px)/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em;
+        user-select:all;-webkit-user-select:all}
+  .code span{display:inline-block;opacity:0;transform:translateY(10px);animation:in .4s var(--ease) forwards}
+  @keyframes in{to{opacity:1;transform:none}}
+  button{width:100%;margin-top:6px;padding:16px;border:0;border-radius:999px;font:600 16px var(--sans);cursor:pointer;
+         background:var(--text);color:var(--bg);transition:transform .2s var(--ease)}
+  button:active{transform:scale(.97)}
+  ol{text-align:left;margin:30px 0 0;padding:0;list-style:none;counter-reset:s}
+  ol li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid var(--line);color:var(--text)}
+  ol li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.08);
+                display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+  .small{font-size:13px;margin-top:26px}
+  .small a{color:var(--muted)}
+  .missing{display:none}
+  .nocode .has{display:none}.nocode .missing{display:block}
+</style>
+</head>
+<body>
+<main>
+  <a class="brand" href="/">ANNÉES</a>
+  <div class="ring" aria-hidden="true"><div>🎁</div></div>
+
+  <div class="has">
+    <div class="eyebrow">Füße geteilt</div>
+    <h1>Jemand hat dir<br>seine Füße geschickt.</h1>
+    <p>Damit jeder Schuh, den du aussuchst, sofort passt.</p>
+    <div class="code" id="code" aria-label="Einladungscode"></div>
+    <button id="copy" type="button">Code kopieren</button>
+    <ol>
+      <li>ANNÉES auf dem iPhone öffnen (bald im App Store).</li>
+      <li>Profil → Familie &amp; Freunde → Code einlösen.</li>
+      <li>„Einfügen“ tippen – fertig.</li>
+    </ol>
+  </div>
+
+  <div class="missing">
+    <div class="eyebrow">Einladung</div>
+    <h1>Hier fehlt der Code.</h1>
+    <p>Öffne den Link bitte direkt aus der Nachricht – oder frag nach einem neuen Code.</p>
+  </div>
+
+  <p class="small">Der Code ist einmal einlösbar und 72 Stunden gültig. Er bleibt in deinem Browser und wird nicht an uns gesendet.<br>
+    <a href="/#datenschutz">Datenschutz</a> · <a href="/#impressum">Impressum</a></p>
+</main>
+<script>
+(function () {
+  // Gleiche Normalisierung wie die App und der Server (engine.circle_norm): Crockford-Base32, I/L → 1, O → 0.
+  var raw = decodeURIComponent((location.hash || "").slice(1)) || new URLSearchParams(location.search).get("c") || "";
+  var c = raw.toUpperCase().replace(/[IL]/g, "1").replace(/O/g, "0").replace(/[^0-9A-Z]/g, "");
+  if (c.length !== 10) { document.body.classList.add("nocode"); return; }
+  var code = c.slice(0, 5) + "-" + c.slice(5);
+  var box = document.getElementById("code");
+  code.split("").forEach(function (ch, i) {
+    var s = document.createElement("span");
+    s.textContent = ch;
+    s.style.animationDelay = (0.25 + i * 0.05) + "s";
+    box.appendChild(s);
+  });
+  var btn = document.getElementById("copy");
+  btn.addEventListener("click", function () {
+    var done = function () { btn.textContent = "Kopiert ✓"; };
+    if (navigator.clipboard) { navigator.clipboard.writeText(code).then(done, function () {}); }
+    else {
+      var r = document.createRange(); r.selectNodeContents(box);
+      var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+      try { document.execCommand("copy"); done(); } catch (e) {}
+    }
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["N4TNN8GFHP.camim-elijah-icloud.com.SchuhDoku"],
+        "components": [
+          { "/": "/f/*", "comment": "Fußkreis: Einladungscode für geteilte Füße" }
+        ]
+      }
+    ]
+  }
+}

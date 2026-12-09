@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<style>
+  body{margin:0;width:300px;background:#080808;color:#f6f5f2;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  .w{padding:18px}
+  .b{font:700 18px Georgia,serif;letter-spacing:.09em}
+  .row{display:flex;align-items:center;justify-content:space-between;margin:16px 0 10px;font-weight:600}
+  .sw{width:42px;height:24px;border-radius:999px;background:#333;position:relative;cursor:pointer;border:0}
+  .sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s}
+  .sw.on{background:#66e0a3}.sw.on::after{transform:translateX(18px)}
+  p{color:#a8a49c;margin:6px 0;font-size:13px}
+  a{color:#9cb8ff}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#6d6a64;margin-right:6px}
+  .dot.on{background:#66e0a3}
+</style>
+</head>
+<body>
+<div class="w">
+  <div class="b">ANNÉES</div>
+  <div class="row"><span>In Shops aktiv</span><button class="sw" id="sw" aria-label="ANNÉES in Shops ein- oder ausschalten"></button></div>
+  <p><span class="dot" id="dot"></span><span id="st">…</span></p>
+  <p>Läuft auf Humanic und shop4runners. Weitere Shops folgen.</p>
+  <p><a href="https://xn--annes-dsa.de/#plugin" target="_blank">années.de</a> · <a href="https://xn--annes-dsa.de/#sicherheit" target="_blank">Datenschutz</a></p>
+</div>
+<script src="popup.js"></script>
+</body>
+</html>

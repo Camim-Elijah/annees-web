@@ -4,7 +4,8 @@
       {
         "appIDs": ["N4TNN8GFHP.camim-elijah-icloud.com.SchuhDoku"],
         "components": [
-          { "/": "/f/*", "comment": "Fußkreis: Einladungscode für geteilte Füße" }
+          { "/": "/f/*", "comment": "Fußkreis: Einladungscode für geteilte Füße" },
+          { "/": "/w/*", "comment": "Web-Pass: QR-Code von années.de, verbindet den Browser mit der App" }
         ]
       }
     ]

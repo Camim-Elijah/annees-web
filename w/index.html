@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Mit ANNÉES verbinden</title>
+<meta name="theme-color" content="#080808">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/site.css">
+<!--
+  Web-Pass (App: SchuhDoku/Core/WebPass.swift, Server: supabase/migrations/20261209210000_web_pass.sql).
+  Link: https://années.de/w/#<kanal>.<schlüssel>. Mit installierter App öffnet iOS direkt die App (Universal Link);
+  diese Seite sieht nur, wer die App nicht hat. Kanal und Schlüssel stehen im Fragment und gehen an keinen Server.
+-->
+<style>
+  body{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:32px 22px;text-align:center}
+  main{max-width:440px}
+  .ring{width:120px;height:120px;margin:30px auto 24px;border-radius:50%;padding:4px;background:conic-gradient(from 0deg,var(--people),var(--planet),var(--lime),var(--people));animation:rot 6s linear infinite}
+  .ring div{width:100%;height:100%;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:46px;animation:rot 6s linear infinite reverse}
+  @media (prefers-reduced-motion:reduce){.ring,.ring div{animation:none}}
+  h1{font-size:clamp(28px,8vw,38px);margin:12px 0}
+</style>
+</head>
+<body>
+<main>
+  <a class="brand" href="/">ANNÉES</a>
+  <div class="ring" aria-hidden="true"><div>🔗</div></div>
+  <div class="eyebrow">Browser verbinden</div>
+  <h1 class="serif">Öffne diesen Code mit der ANNÉES-App.</h1>
+  <p class="muted">Dieser QR-Code verbindet einen Browser mit deinem Fußscan. Mit installierter App öffnet sich ANNÉES automatisch — hier landest du nur, wenn die App fehlt oder der Code mit einem anderen Gerät gescannt wurde.</p>
+  <p class="muted" style="margin-top:14px">ANNÉES für iPhone kommt bald in den App Store.</p>
+  <div class="row" style="justify-content:center;margin-top:26px"><a class="btn primary" href="/#shop">Zum Shop</a><a class="btn ghost" href="/#sicherheit">Wie das funktioniert</a></div>
+</main>
+</body>
+</html>

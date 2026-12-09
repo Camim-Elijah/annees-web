@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "ANNÉES – Passform in jedem Shop",
+  "short_name": "ANNÉES",
+  "version": "1.0.0",
+  "description": "Zeigt deine Schuhgröße aus der ANNÉES-App direkt auf Produktseiten von Online-Shops. Unabhängige Erweiterung von ANNÉES.",
+  "homepage_url": "https://xn--annes-dsa.de/#plugin",
+  "icons": { "16": "icons/icon-16.png", "32": "icons/icon-32.png", "48": "icons/icon-48.png", "128": "icons/icon-128.png" },
+  "action": { "default_title": "ANNÉES", "default_popup": "popup.html", "default_icon": { "16": "icons/icon-16.png", "32": "icons/icon-32.png" } },
+  "background": { "service_worker": "bg.js", "type": "module" },
+  "permissions": ["storage"],
+  "host_permissions": ["https://bfliaqgpabsclozccxff.supabase.co/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://xn--annes-dsa.de/*", "https://www.xn--annes-dsa.de/*"],
+      "js": ["bridge.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://www.humanic.net/*", "https://humanic.net/*", "https://shop4runners.com/*", "https://www.shop4runners.com/*"],
+      "js": ["shop.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
